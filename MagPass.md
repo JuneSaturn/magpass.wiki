@@ -1,4 +1,3 @@
-# MagPass
 `.magpass` is a binary file format that stores the player's info, such as an avatar, nickname and profile color, along with save data from each game.
 
 ## Structure
