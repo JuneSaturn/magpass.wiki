@@ -1,0 +1,1 @@
+MagPass is an open standard and file format that keeps your save data from multiple games, locally, in a single profile file.
