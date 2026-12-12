@@ -4,6 +4,6 @@
 | Name | Language | Target | Status |
 | :--- | :--- | :--- | :--- |
 | MagPort Robust | Rust | MagPass Hub | ⌛ **PENDING** |
-| MagPort Unicorn | C# | Unity | 🛠️ **ONGOING** |
+| [MagPort Unicorn](https://github.com/JuneSaturn/magpass/tree/main/magport/cs) | C# | Unity | 🛠️ **ONGOING** |
 | MagPort Macduff | GML | GameMaker | 📄 **TBD** |
 | MagPort Bluerobo | GDScript | Godot | 📄 **TBD** |
