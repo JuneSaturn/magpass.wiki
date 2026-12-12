@@ -1,5 +1,12 @@
 **MagPort** is an open-source library that you embed in your game to add support for the `.magpass` format.
 
+## Features
+* Issue a new `.magpass` file with a custom name and avatar.
+* Save the game's own data to and load it from a `.magpass` file.
+* Read the profile from a `.magpass` file (except private fields).
+* Update the name and avatar.
+* Verify if a `.magpass` file is readable.
+
 ## Implementations
 | Name | Language | Target | Status |
 | :--- | :--- | :--- | :--- |
