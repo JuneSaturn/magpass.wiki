@@ -1,3 +1,5 @@
+<img width="640" height="360" alt="banner_magport01" src="https://github.com/user-attachments/assets/4cfd8e0c-1737-41ee-93d1-28aa073e718b" />
+
 **MagPort** is an open-source library that you embed in your game to add support for the `.magpass` format.
 
 ## Features
@@ -15,3 +17,4 @@
 | MagPort Monty | Python | TBD | 📄 **TBD** |
 | MagPort Macduff | GML | GameMaker | 📄 **TBD** |
 | MagPort Bluerobo | GDScript | Godot | 📄 **TBD** |
+
